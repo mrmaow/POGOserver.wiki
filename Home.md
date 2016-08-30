@@ -1,1 +1,1 @@
-Welcome to the POGOserver wiki!
+Welcome to the POGOserver wiki! Use the sidebar to navigate!
